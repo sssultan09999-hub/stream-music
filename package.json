@@ -1,0 +1,24 @@
+{
+  "name": "lunabot-music",
+  "version": "1.0.0",
+  "description": "A real-time Discord music bot with slash commands and interactive buttons",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "@discordjs/voice": "^0.19.2",
+    "distube": "^5.2.3",
+    "@distube/ytdl-core": "^4.16.12",
+    "@distube/yt-dlp": "^2.0.1",
+    "@distube/spotify": "^2.0.2",
+    "@distube/soundcloud": "^2.0.4",
+    "opusscript": "^0.1.1",
+    "libsodium-wrappers": "^0.8.4",
+    "ffmpeg-static": "^5.3.0",
+    "dotenv": "^16.4.5"
+  }
+}
